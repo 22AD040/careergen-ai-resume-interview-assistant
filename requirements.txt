@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+google-generativeai
+langsmith
+python-dotenv
+fpdf
+reportlab
+pdfplumber
